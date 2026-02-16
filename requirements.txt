@@ -1,0 +1,7 @@
+streamlit
+pandas
+matplotlib
+langchain
+langchain-community
+langchain-ollama
+openpyxl
