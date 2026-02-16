@@ -14,11 +14,6 @@ An AI-powered analytics assistant that lets users explore business data using na
 
 Python, LangChain, Ollama, Streamlit, Pandas, Matplotlib
 
-## How to Run
-
-pip install -r requirements.txt
-
-streamlit run app.py
 
 ## Example Questions
 
@@ -30,3 +25,4 @@ streamlit run app.py
 ## Goal
 
 Demonstrate how AI can assist decision making using real business data.
+
